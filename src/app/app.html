@@ -1,0 +1,44 @@
+
+
+<h1>TODO-LIST</h1>
+<div class="main">
+<div class="box1">
+<input type="text" name="name" [(ngModel)]="list" class="text" placeholder="Enter your list">
+<button (click)="add()" class="add">ADD</button><br>
+
+<div class="array1" *ngFor="let item of array1;let i=index">
+  {{item}}
+   
+  <button (click)="inpro(item,i)" class="inpro">INPROGRESS</button></div>
+
+</div>
+
+
+<div class="box2" >
+<div class="array1"  *ngFor="let item of array2;let i=index">
+  {{item}}
+
+    <button (click)="complete(item,i)" class="inpro">COMPLETE</button>
+
+</div>
+
+
+<div class="box3">
+
+  <div class="array1" *ngFor="let item of array3;let i=index">
+    {{item}}
+  </div>
+
+
+
+
+</div>
+</div>
+
+
+
+
+
+
+
+</div>
